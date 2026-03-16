@@ -23,3 +23,6 @@ Patients looking for dental treatments such as cleaning, whitening, and braces.
 
 ## Goal
 Improve trust and encourage users to book appointments easily.
+
+My Figama Design link
+https://www.figma.com/design/Hj8k17zoflc8j5RCIfIt0c/Dental-Clinic-Website-Redesign?node-id=1-3&t=WKPrUi9nsqvZQeV9-1
